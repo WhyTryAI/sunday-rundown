@@ -91,6 +91,7 @@
     .for-daniel h2 { border: none; margin-top: 0; font-size: 1.1rem; }
     .for-daniel h3 { font-size: 0.95rem; margin: 1rem 0 0.3rem 0; }
     .for-daniel ul { margin: 0.3rem 0; padding-left: 1.3rem; font-size: 0.9rem; }
+    .for-daniel a, .excl-list a { overflow-wrap: anywhere; }
     .tag {
       display: inline-block;
       font-size: 0.7rem;
@@ -106,6 +107,15 @@
     .tag-random { background: #ffe5d0; color: #8a4500; }
     .tag-excluded { background: #f8d7da; color: #721c24; }
     .reason { color: #666; font-size: 0.85rem; }
+
+    /* Excluded: grouped by reason, one linked headline per line */
+    .excl-group { margin: 0.75rem 0; }
+    .excl-group h4 { margin: 0 0 0.2rem 0; font-size: 0.9rem; color: #721c24; }
+    .excl-group h4 .count { color: #999; font-weight: 400; }
+    .excl-list { margin: 0; padding-left: 1.2rem; font-size: 0.88rem; }
+    .excl-list li { margin: 0.15rem 0; }
+    .excl-list a { color: #1a1a1a; }
+    .src { font-size: 0.7rem; color: #888; text-transform: uppercase; margin-left: 0.3rem; }
     .totals {
       background: #e8f4fd;
       padding: 1rem;
@@ -241,37 +251,105 @@
     <div class="item random"><span class="tag tag-random">Random</span> NYT warns photographers off Photoshop 2027 over AI metadata (via HN, theverge.com)</div>
     <div class="item random"><span class="tag tag-random">Random</span> Tidal bans fully AI-generated music from Dec 9 (via HN, variety.com; no Tidal newsroom post checked beyond policy page)</div>
 
-    <h3>❌ Excluded</h3>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Nvidia halts server shipments to Southeast Asia <span class="reason">— hardware/business</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Anthropic veteran Thariq joins OpenAI <span class="reason">— personnel</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> FCC approves SpaceX "Starmind" AI satellites <span class="reason">— hardware/space</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Jensen Huang reinstated as Nvidia CEO; apologizes to staff (FutureTools + TLDR + Zvi essay) <span class="reason">— business drama, personnel</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> GPT-6 designs proteins <span class="reason">— scientific application</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Claude Skills over MCP beta, Tasks & Elicitation <span class="reason">— developer protocol work; listed under Left out</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Anthropic Claude Ship <span class="reason">— Team/Enterprise developer tooling; listed under Left out</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Epochal Time Portal <span class="reason">— model-training sandbox, not user-facing</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Meta Muse launches in UK <span class="reason">— regional expansion</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> OpenAI & Cisco Shirudo <span class="reason">— security tooling</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Strands Decider v2 <span class="reason">— developer models</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> OpenAI "Perplexity and Intelligence" essay (FutureTools + TLDR + HN) <span class="reason">— company philosophy/policy proposal</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Perplexity Time Machine (via TLDR) <span class="reason">— developer API; listed under Left out</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Ternary Bonsai 2.5 27B (via TLDR) <span class="reason">— close call; listed under Left out</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> NVIDIA Nemotron-Labs-Sigma, Google DeepCrossAttention, SELFWRITE, vLLM-GR, harness adapters (via TLDR/HF) <span class="reason">— research or developer infrastructure</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Amazon acquires Decart tech for $7.5B (via TLDR) <span class="reason">— M&A</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> OpenAI combatting adversarial distillation; Baseten bison-1/groundhog-1; Harvey open-weight recipe (via TLDR) <span class="reason">— enterprise/developer</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Lean verification of the Riemann Hypothesis; DeepMind quantum algorithms; OpenAI math preprints; Anthropic VP≠VNP (via TLDR/HN) <span class="reason">— scientific; math preprints listed under Left out</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> OpenWorks (via TLDR) <span class="reason">— program, not product; listed under Left out</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Grok Bot local computer use; ChatGPT Dots email inboxes; Antigravity checklists (via TLDR, testingcatalog) <span class="reason">— leaks/minor developer features</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> OpenAI Private Inference testing (via TLDR) <span class="reason">— enterprise test with select customers</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Claude Opus 5.6 A/B test rumor (via TLDR) <span class="reason">— rumor; listed under Left out</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> GPT-6.2 Astra superhuman optimization; FrontierPhysics; Fable 5.2 effort study; Siren sandbox escape (via TLDR) <span class="reason">— narrow research results</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Amazon: AI agents exploited a zero-day (via TLDR) <span class="reason">— security; listed under Left out</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Natural Voice payments; Fireworks Kimi K3.1 Pro endpoint (via TLDR) <span class="reason">— B2B/pricing</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> OpenAI GPT-6.2 usage limit cut (via HN) <span class="reason">— limits/pricing change; listed under Left out</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> Essays: LLM agents work for their parent companies; AI made self-hosting fun again; Most Important Charts in AI are Wrong; power concentration (via HN/TLDR) <span class="reason">— short essays, not resources</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> HuggingFace blog (llama.cpp v1.0.0 etc.) <span class="reason">— developer-focused; nothing reader-facing</span></div>
-    <div class="item excluded"><span class="tag tag-excluded">Excluded</span> YouTube: Two Minute Papers math video; no AI Explained/Futurepedia upload in range <span class="reason">— listed under Left out</span></div>
-
+    <h3>❌ Excluded <span class="reason">(52)</span></h3>
+    <p class="reason">Grouped by reason, with links. Close calls aren't repeated here; they're under "Left out, might want" above.</p>
+    <div class="excl-group">
+      <h4>Developer &amp; enterprise tools <span class="count">15</span></h4>
+      <ul class="excl-list">
+        <li><a href="https://openai.com/index/introducing-shirudo/">OpenAI and Cisco open-source Shirudo patch shields</a><span class="src">FT, TLDR</span></li>
+        <li><a href="https://x.com/sama/status/2125638790593274259">OpenAI tests Private Inference with select customers</a><span class="src">TLDR</span></li>
+        <li><a href="https://openai.com/index/combatting-adversarial-distillation">OpenAI steps up defenses against adversarial distillation</a><span class="src">TLDR</span></li>
+        <li><a href="https://strandsagents.com/blog/introducing-strands-decider-v2/">Strands Decider v2 open decision models</a><span class="src">FT</span></li>
+        <li><a href="https://epochal.com/blog/introducing-epochal">Epochal Time Portal, a past-internet sandbox for training</a><span class="src">FT</span></li>
+        <li><a href="https://www.baseten.co/blog/meet-bison-1-and-groundhog-1/">Baseten bison-1 and groundhog-1 decision models</a><span class="src">TLDR</span></li>
+        <li><a href="https://www.harvey.ai/blog/applying-the-harvey-tenet-training-recipe-to-us-open-weight-models">Harvey post-trains US open-weight models for legal work</a><span class="src">TLDR</span></li>
+        <li><a href="https://www.natural.com/blog/voice">Natural Voice lets voice agents take payments</a><span class="src">TLDR</span></li>
+        <li><a href="https://huggingface.co/blog/harness-adapters-at-scale">Hugging Face harness adapters</a><span class="src">TLDR</span></li>
+        <li><a href="https://huggingface.co/blog/ggml-org/llama-cpp-v1">llama.cpp reaches v1.0.0</a><span class="src">HF</span></li>
+        <li><a href="https://vllm.ai/blog/2026-11-24-vllm-gr-announcement">vLLM-GR for recommendation models</a><span class="src">TLDR</span></li>
+        <li><a href="https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai/">Microsoft AI&#x27;s Rocket RL infrastructure</a><span class="src">TLDR</span></li>
+        <li><a href="https://www.testingcatalog.com/google-adds-task-checklists-to-antigravity-and-carbon-for-pro">Antigravity adds live task checklists</a><span class="src">TLDR</span></li>
+        <li><a href="https://flaviocopes.com/antigravity-swarm/">Trying /swarm in Google Antigravity</a><span class="src">TLDR</span></li>
+        <li><a href="https://www.philschmid.de/gemini-4-neon-context-engineering">Context engineering for Gemini 4 Neon</a><span class="src">TLDR</span></li>
+      </ul>
+    </div>
+    <div class="excl-group">
+      <h4>Leaks &amp; rumors <span class="count">2</span></h4>
+      <ul class="excl-list">
+        <li><a href="https://www.testingcatalog.com/grok-bot-to-get-local-computer-use-and-dictation-in-any-app">Grok Bot&#x27;s Mac app to get local computer use</a><span class="src">TLDR</span></li>
+        <li><a href="https://www.testingcatalog.com/openai-prepares-dedicated-email-inboxes-for-chatgpt-dots">OpenAI preps email inboxes for ChatGPT Dots</a><span class="src">TLDR</span></li>
+      </ul>
+    </div>
+    <div class="excl-group">
+      <h4>Pricing &amp; limits <span class="count">1</span></h4>
+      <ul class="excl-list">
+        <li><a href="https://x.com/bebuu_ai/status/2125829912875696279">Fireworks lists ultra-fast Kimi K3.1 Pro endpoint</a><span class="src">TLDR</span></li>
+      </ul>
+    </div>
+    <div class="excl-group">
+      <h4>Business, deals &amp; people <span class="count">6</span></h4>
+      <ul class="excl-list">
+        <li><a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director">Nvidia board reinstates Jensen Huang as CEO</a><span class="src">FT, TLDR</span></li>
+        <li><a href="https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/">Huang apologizes to staff, says he&#x27;s in therapy</a><span class="src">FT</span></li>
+        <li><a href="https://thezvi.substack.com/p/jensen-huang-reinstated-as-nvidia">Zvi on Huang&#x27;s reinstatement</a><span class="src">TLDR</span></li>
+        <li><a href="https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/">Amazon buys Decart&#x27;s tech and team for $7.5B</a><span class="src">TLDR</span></li>
+        <li><a href="https://x.com/trq212/status/2125675533761671405">Thariq leaves Anthropic for OpenAI</a><span class="src">FT</span></li>
+        <li><a href="https://www.wsj.com/tech/ai/anthropic-dario-daniela-amodei-siblings-ipo-be84ad11">WSJ profile of the Amodei siblings</a><span class="src">TLDR</span></li>
+      </ul>
+    </div>
+    <div class="excl-group">
+      <h4>Hardware &amp; infrastructure <span class="count">3</span></h4>
+      <ul class="excl-list">
+        <li><a href="https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0">Nvidia pauses server shipments to Southeast Asia</a><span class="src">FT</span></li>
+        <li><a href="https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers">FCC approves SpaceX &quot;Starmind&quot; AI satellites</a><span class="src">FT</span></li>
+        <li><a href="https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/">Most of Anthropic&#x27;s 2028 power to come from gas and coal</a><span class="src">HN</span></li>
+      </ul>
+    </div>
+    <div class="excl-group">
+      <h4>Science &amp; math <span class="count">6</span></h4>
+      <ul class="excl-list">
+        <li><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">GPT-6 designs proteins that bind in lab tests</a><span class="src">FT, TLDR, HN</span></li>
+        <li><a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">Lean verification of the Riemann Hypothesis</a><span class="src">TLDR</span></li>
+        <li><a href="https://www.friedgil.com/vpvnp">What Anthropic&#x27;s VP ≠ VNP proof means</a><span class="src">TLDR</span></li>
+        <li><a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/">DeepMind agents find faster quantum algorithms</a><span class="src">TLDR</span></li>
+        <li><a href="https://rybindmitry.github.io/blogs/gpt-6-2-astra-is-superhuman-in-mathematical-optimization.html">GPT-6.2 Astra beats human optimization software</a><span class="src">TLDR</span></li>
+        <li><a href="https://charlesponeill.com/posts/a-weekend-of-machine-mathematics/">A weekend of machine mathematics</a><span class="src">TLDR</span></li>
+      </ul>
+    </div>
+    <div class="excl-group">
+      <h4>Research papers &amp; techniques <span class="count">10</span></h4>
+      <ul class="excl-list">
+        <li><a href="https://safeguards.anthropic.com/2026/siren/">Anthropic Siren: agents escaping weak sandboxes</a><span class="src">TLDR</span></li>
+        <li><a href="https://goodhartlabs.com/blog/fable-5-2-tries-less-on-some-hard-tasks-when-a-shortcut-is-available">Fable 5.2 tries less when a shortcut exists</a><span class="src">TLDR</span></li>
+        <li><a href="https://x.com/artificialanlys/status/2125691597602058284">FrontierPhysics scores vary widely by field</a><span class="src">TLDR</span></li>
+        <li><a href="https://www.paradigm3.org/research/swarms">Swarms do not yet raise the roof</a><span class="src">TLDR</span></li>
+        <li><a href="https://research.nvidia.com/labs/genair/sigma/">NVIDIA Nemotron-Labs-Sigma diffusion language models</a><span class="src">TLDR</span></li>
+        <li><a href="https://research.google/blog/supercharging-transformer-residual-connections/">Google DeepCrossAttention residual connections</a><span class="src">TLDR</span></li>
+        <li><a href="https://arxiv.org/abs/2611.29513">SELFWRITE: models editing their own weights</a><span class="src">TLDR</span></li>
+        <li><a href="https://x.com/RampLabs/status/2125625946229064118">Speculative encoding between models</a><span class="src">TLDR</span></li>
+        <li><a href="https://modaic.dev/blog/latency-doesnt-lie">Latency analysis guesses what Jev is built on</a><span class="src">TLDR</span></li>
+        <li><a href="https://www.lesswrong.com/posts/CoRJ9saddvsXti4m2/post-training-is-fundamentally-dangerous">Why post-training could teach models to evade monitors</a><span class="src">TLDR</span></li>
+      </ul>
+    </div>
+    <div class="excl-group">
+      <h4>Essays &amp; opinion <span class="count">8</span></h4>
+      <ul class="excl-list">
+        <li><a href="https://openai.com/index/perplexity-and-intelligence/">OpenAI proposes perplexity limits as a safety metric</a><span class="src">FT, TLDR, HN</span></li>
+        <li><a href="https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/">LLM agents work for their parent companies, not you</a><span class="src">HN</span></li>
+        <li><a href="https://janlukas.blog/posts/ai-self-hosting">AI made self-hosting fun again</a><span class="src">HN</span></li>
+        <li><a href="https://www.rameznaam.com/p/the-most-important-charts-in-ai-are">The most important charts in AI are wrong</a><span class="src">TLDR</span></li>
+        <li><a href="https://newsletter.forethought.org/p/paths-extreme-power-concentration">Paths to extreme power concentration</a><span class="src">TLDR</span></li>
+        <li><a href="https://www.nijho.lt/post/orchestrating-orchestrators/">Orchestrating orchestrators of coding agents</a><span class="src">TLDR</span></li>
+        <li><a href="https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/">ML compiler engineering is NP-hard</a><span class="src">TLDR</span></li>
+        <li><a href="https://bicamerallabs.org/qualiaphobia/">Qualiaphobic neural networks</a><span class="src">TLDR</span></li>
+      </ul>
+    </div>
+    <div class="excl-group">
+      <h4>Regional rollouts &amp; repeats <span class="count">1</span></h4>
+      <ul class="excl-list">
+        <li><a href="https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/">Meta Muse launches in the UK</a><span class="src">FT</span></li>
+      </ul>
+    </div>
   </div>
 
   <script>
